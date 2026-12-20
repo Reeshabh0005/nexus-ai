@@ -1,0 +1,31 @@
+{
+  "name": "nexus-ai-vscode",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+"scripts": {
+  "dev": "concurrently -n client,server -c green,cyan \"npm run client\" \"npm run server\"",
+  "client": "vite",
+  "server": "node server/index.js",
+  "build": "vite build",
+  "start": "node server/index.js"
+},
+  "dependencies": {
+    "@react-three/drei": "^9.114.0",
+    "@react-three/fiber": "^8.17.10",
+    "d3-geo": "^3.1.2",
+    "framer-motion": "^11.11.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.27.0",
+    "recharts": "^2.13.0",
+    "three": "^0.169.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "concurrently": "^9.0.1",
+    "vite": "^5.4.10"
+  }
+}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-export const API = import.meta.env.VITE_API_URL || "http://localhost:3001";
+export const API = import.meta.env.VITE_API_URL || "";
 
 export async function health() {
   const r = await fetch(`${API}/api/health`);
